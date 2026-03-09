@@ -55,8 +55,4 @@
       https://github.com/paramiko/paramiko
       https://github.com/ktbyers/netmiko
 
-- NetGroup Packet Filter Driver service 확인, 정지, 실행
 
-      sc query npf
-      net stop npf
-      net start npf
