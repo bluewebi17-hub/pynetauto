@@ -15,11 +15,10 @@
             [Customize installation]을 선택합니다.
 
         Optional Features: 모든 항목이 체크된 상태로 [Next]를 누릅니다.
-        
+
         Advanced Options (중요):
 
             [Install for all users]를 체크합니다 (C드라이브 루트 설치 시 권한 문제 방지).
-
             [Customize install location] 칸에 기존 경로를 지우고 C:\Python312를 직접 입력합니다.
 
         설치 완료: [Install] 버튼을 눌러 마무리합니다.
@@ -30,16 +29,15 @@
 
         설치 명령어
         터미널을 열고 아래 명령어를 순서대로 입력하세요.
+            
+            # 1. 패키지 업데이트 및 저장소 도구 설치
+            sudo apt update
+            sudo apt install software-properties-common -y
 
-        Bash
-        # 1. 패키지 업데이트 및 저장소 도구 설치
-        sudo apt update
-        sudo apt install software-properties-common -y
+            # 2. deadsnakes PPA 저장소 추가
+            sudo add-apt-repository ppa:deadsnakes/ppa -y
+            sudo apt update
 
-        # 2. deadsnakes PPA 저장소 추가
-        sudo add-apt-repository ppa:deadsnakes/ppa -y
-        sudo apt update
-
-        # 3. Python 3.12 설치
-        sudo apt install python3.12 python3.12-venv python3.12-dev -y
+            # 3. Python 3.12 설치
+            sudo apt install python3.12 python3.12-venv python3.12-dev -y
 
