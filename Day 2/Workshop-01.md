@@ -1,5 +1,8 @@
 ### WorkShop-01 설정
 
+<img src="https://gitlab.ideacube.co.kr/ideacube/pynetauto/-/raw/main/Day%202/WorkShop-01.png?ref_type=heads">
+
+
 - R1 설정
 
         enable
