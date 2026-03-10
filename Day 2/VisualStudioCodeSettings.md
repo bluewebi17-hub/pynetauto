@@ -48,7 +48,7 @@
         
         Host my-ubuntu-server           # 본인이 식별하기 위한 이름
             HostName 192.168.x.x        # 서버의 실제 IP 주소 또는 도메인
-            User ubuntu                 # 서버 접속 계정명
+            User user1                 # 서버 접속 계정명
             IdentityFile ~/.ssh/id_rsa  # 로컬에 있는 개인키 경로 (필요시)
 
 5. 서버 접속 및 확인
