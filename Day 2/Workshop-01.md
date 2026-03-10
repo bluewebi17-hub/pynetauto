@@ -49,6 +49,12 @@ disconnect(terminal 끊음)
 - UbuntuServer 설정
 
 ```
+- edit config를 선택해서 다음의 내용 수정
+auto eth0
+iface eth0 inet dhcp
+# 정지 및 시작
+
+- console 접속
 # apt update 
 # apt install openssh-server sudo software-properties-common
 # add-apt-repository ppa:deadsnakes/ppa
@@ -78,4 +84,5 @@ iface eth0 inet static
         # 아래 두 줄처럼 'up'을 앞에 붙여주면 네트워크가 켜질 때 실행됨.
         up mkdir -p /var/run/sshd
         up /usr/sbin/sshd
+# 정지 및 시작
 ```
