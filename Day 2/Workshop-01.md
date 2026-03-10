@@ -59,7 +59,7 @@ iface eth0 inet dhcp
 # apt install openssh-server sudo software-properties-common
 # add-apt-repository ppa:deadsnakes/ppa
 # apt update
-# apt install python3.12 python3.12-venv python3.12-dev python3-pip
+# apt install python3.12 python3.12-venv python3.12-dev python3-pip python3-venv
 # python3.12 --version
 
 # useradd -m -s /bin/bash user1
@@ -77,12 +77,12 @@ iface eth0 inet dhcp
 - edit config를 선택해서 다음의 내용 수정
 auto eth0
 iface eth0 inet static
-        address 192.168.229.10
-        netmask 255.255.255.0
-        gateway 192.168.229.2
-        up echo nameserver 8.8.8.8 > /etc/resolv.conf
-        # 아래 두 줄처럼 'up'을 앞에 붙여주면 네트워크가 켜질 때 실행됨.
-        up mkdir -p /var/run/sshd
-        up /usr/sbin/sshd
+    address 192.168.229.10
+    netmask 255.255.255.0 
+    pre-up ip addr flush dev eth0
+    up ip route replace default via 192.168.229.2
+    up echo nameserver 8.8.8.8 > /etc/resolv.conf
+    up mkdir -p /var/run/sshd
+    up /usr/sbin/sshd -D &
 # 정지 및 시작
 ```
