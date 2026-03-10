@@ -5,34 +5,34 @@
 
 - R1 설정
 
-        enable
-        configure terminal
+enable
+configure terminal
 
-        interface FastEthernet0/0
-        ip address 192.168.229.20 255.255.255.0
-        no shutdown
-        exit
+interface FastEthernet0/0
+ ip address 192.168.229.20 255.255.255.0
+ no shutdown
+ exit
 
-        interface FastEthernet0/1
-        ip address 7.7.7.2 255.255.255.0
-        no shutdown
-        exit
+interface FastEthernet0/1
+ ip address 7.7.7.2 255.255.255.0
+ no shutdown
+ exit
 
-        ip route 0.0.0.0 0.0.0.0 192.168.229.2
+ip route 0.0.0.0 0.0.0.0 192.168.229.2
 
-        access-list 1 permit 7.7.7.0 0.0.0.255
-        ip nat inside source list 1 interface FastEthernet0/0 overload
+access-list 1 permit 7.7.7.0 0.0.0.255
+ip nat inside source list 1 interface FastEthernet0/0 overload
 
-        interface FastEthernet0/0
-        ip nat outside
-        exit
+interface FastEthernet0/0
+ ip nat outside
+ exit
 
-        interface FastEthernet0/1
-        ip nat inside
-        exit
+interface FastEthernet0/1
+ ip nat inside
+ exit
 
-        end
-        write
+end
+write
 
 
 - PC-1 설정
