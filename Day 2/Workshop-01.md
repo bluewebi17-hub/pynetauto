@@ -5,6 +5,7 @@
 
 - R1 설정
 
+```
 enable
 configure terminal
 
@@ -33,7 +34,7 @@ interface FastEthernet0/1
 
 end
 write
-
+```
 
 - PC-1 설정
 
