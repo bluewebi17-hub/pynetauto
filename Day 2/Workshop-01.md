@@ -59,7 +59,7 @@ iface eth0 inet dhcp
 # apt install openssh-server sudo software-properties-common
 # add-apt-repository ppa:deadsnakes/ppa
 # apt update
-# apt install python3.12 python3.12-venv python3.12-dev
+# apt install python3.12 python3.12-venv python3.12-dev python3-pip
 # python3.12 --version
 
 # useradd -m -s /bin/bash user1
