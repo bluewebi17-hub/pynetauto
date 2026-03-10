@@ -1,3 +1,12 @@
+### 리눅스 종류
+
+        - CentOS -> 록키 리눅스(Rocky Linux) 또는 알마 리눅스(AlmaLinux)
+          Rocky Linkx: https://rockylinux.org/
+          AlmaLinux: https://almalinux.org/
+
+        - Ubuntu
+          https://ubuntu.com/
+
 ### 디렉토리 확인 및 이동
 
         pwd (present working directory): 현재 내가 위치한 디렉토리의 전체 경로를 출력합니다.
