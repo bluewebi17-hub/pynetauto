@@ -10,6 +10,7 @@ https://gns3.com/marketplace/appliances
     https://upw.io/4El/vios-adventerprisek9-m.spa.159-3.m6.qcow2
     
     IOSv_startup_config.img
+    https://upw.io/4yj/IOSv_startup_config.img/1000
 
 
 
