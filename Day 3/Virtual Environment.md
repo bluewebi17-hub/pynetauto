@@ -1,4 +1,3 @@
-```
 1. 주요 내용 요약
 파이썬 가상 환경이란?
 
@@ -67,4 +66,3 @@ print("Google Status Code:", response.status_code)
 
 
 deactivate
-```
