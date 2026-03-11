@@ -1,5 +1,9 @@
 ### WorkShop-02 설정
 
+
+<img src="https://gitlab.ideacube.co.kr/ideacube/pynetauto/-/raw/main/Day%204/WorkShop-02.png">
+
+
 - R1(Cisco 3725): 192.168.229.134
 
 - Loopback: 7.7.7.1
