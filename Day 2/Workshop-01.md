@@ -77,7 +77,7 @@ iface eth0 inet dhcp
 - edit config를 선택해서 다음의 내용 수정
 auto eth0
 iface eth0 inet static
-    address 192.168.229.10
+    address 192.168.229.20
     netmask 255.255.255.0 
     pre-up ip addr flush dev eth0
     up ip route replace default via 192.168.229.2
