@@ -11,6 +11,8 @@ configure terminal
 
 interface FastEthernet0/0
  ip address 192.168.229.20 255.255.255.0
+ duplex full
+ speed 100
  no shutdown
  exit
 
