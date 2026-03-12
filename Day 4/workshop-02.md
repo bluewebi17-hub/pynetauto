@@ -8,15 +8,15 @@
 ```
 configure terminal
 interface FastEthernet 0/0
- no ip address dhcp
- ip address 192.168.229.134 255.255.255.0
- speed 100
- duplex full
- no shutdown
+no ip address dhcp
+ip address 192.168.229.134 255.255.255.0
+speed 100
+duplex full
+no shutdown
 exit
 interface FastEthernet 0/1
- ip address 7.7.7.2 255.255.255.0
- no shutdown
+ip address 7.7.7.2 255.255.255.0
+no shutdown
 exit
 ip domain-lookup
 ip name-server 192.168.229.2
