@@ -129,10 +129,3 @@ no exec-timeout
 end
 write memory
 ```
-- SW2: 192.168.229.102
-
-- SW3: 192.168.229.103
-
-
-
-
