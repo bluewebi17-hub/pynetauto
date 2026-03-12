@@ -89,6 +89,7 @@ write memory
 configure terminal
 hostname SW2
 no ip domain-lookup
+service password-encryption
 enable secret cisco123
 username autoadmin privilege 15 secret cisco123
 interface vlan 1
@@ -112,6 +113,7 @@ write memory
 configure terminal
 hostname SW3
 no ip domain-lookup
+service password-encryption
 enable secret cisco123
 username autoadmin privilege 15 secret cisco123
 interface vlan 1
